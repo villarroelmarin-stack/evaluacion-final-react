@@ -66,10 +66,20 @@ https://melodic-trifle-817f8f.netlify.app/
 Repositorio:
 https://github.com/villarroelmarin-stack/evaluacion-final-react
 
-## Estado del proyecto
-Ejercicio 1: Completado.
-Ejercicio 2: Completado.
-Ejercicio 3: Parcialmente completado.
 
-La exportación a APK Android y las pruebas en dispositivo
-están pendientes.
+## Estado del proyecto
+
+- Ejercicio 1: Completado y probado.
+- Ejercicio 2: Completado y probado con Firebase Firestore.
+- Ejercicio 3: Implementación parcial.
+
+### Aplicación Android
+- APK generado mediante Apache Cordova.
+- APK de distribución firmado digitalmente.
+- Firma verificada mediante apksigner (v2 y v3).
+- APK instalado en Honor 400.
+
+### Limitaciones
+Firebase Storage no fue implementado porque el proyecto
+utiliza el plan gratuito Spark, que requiere activar
+facturación para habilitar Storage.

@@ -1,16 +1,75 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# Evaluación Final – Programación de Componentes
 
-Currently, two official plugins are available:
+## Descripción
+Aplicación web de tienda online desarrollada con React y Vite.
+Permite visualizar productos, administrar un carrito de compras
+y registrar clientes mediante Firebase.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tecnologías utilizadas
+- React y JavaScript
+- Vite
+- HTML y CSS
+- Bootstrap
+- Firebase Authentication
+- Cloud Firestore
+- simple-react-validator
 
-## React Compiler
+## Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Ejercicio 1: Tienda y carrito
+- Catálogo de seis productos.
+- Componentes padre e hijo.
+- Comunicación mediante props y callbacks.
+- Renderizado de productos con map().
+- Administración del carrito mediante state y this.setState().
+- Control de stock y cálculo del total de compra.
 
-## Expanding the Oxlint configuration
+### Ejercicio 2: Formularios y Firestore
+- Formulario de registro de clientes.
+- Validaciones de campos.
+- Almacenamiento de clientes en Firestore.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Ejercicio 3: Bootstrap y Firebase
+- Diseño adaptable con Bootstrap.
+- Registro e inicio de sesión mediante Firebase Authentication.
+- Control de acceso para registrar clientes.
+
+Nota: Firebase Storage no se implementó porque requiere
+habilitar la facturación del proyecto Firebase.
+
+## Instalación y ejecución
+
+1. Descargar o clonar el repositorio.
+2. Abrir una terminal en la carpeta del proyecto.
+3. Instalar las dependencias:
+
+    npm install
+
+4. Ejecutar la aplicación:
+
+    npm run dev
+
+5. Abrir la dirección local indicada por Vite.
+
+## Compilación de producción
+
+    npm run build
+
+La versión de producción se genera en la carpeta dist.
+
+## Enlaces
+
+Aplicación publicada:
+https://melodic-trifle-817f8f.netlify.app/
+
+Repositorio:
+https://github.com/villarroelmarin-stack/evaluacion-final-react
+
+## Estado del proyecto
+Ejercicio 1: Completado.
+Ejercicio 2: Completado.
+Ejercicio 3: Parcialmente completado.
+
+La exportación a APK Android y las pruebas en dispositivo
+están pendientes.
